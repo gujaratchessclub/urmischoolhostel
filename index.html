@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hostel Manager</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="boot" class="boot">Loading…</div>
+
+<div id="auth" class="auth hide"></div>
+
+<div id="app" class="hide">
+  <header class="top">
+    <div class="brand" id="brand">Hostel Manager</div>
+    <div class="clock"><div id="ctime"></div><div id="cdate"></div></div>
+    <button id="logout" class="btn sm" type="button">Logout</button>
+  </header>
+  <div class="subbar"><span id="who"></span><span id="sess"></span></div>
+  <nav id="nav" class="nav"></nav>
+  <main id="page"></main>
+</div>
+
+<div id="modal" class="modal"></div>
+<div id="toast" class="toast"></div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
