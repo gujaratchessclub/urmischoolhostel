@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hostel Manager</title>
+<meta name="theme-color" content="#2a2380">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+<link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js">
+<link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js">
+<link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
+<div id="boot" class="boot">Loading…</div>
+
+<div id="auth" class="auth hide"></div>
+
+<div id="app" class="hide">
+  <header class="top">
+    <div class="logo">🏠</div><div class="brand"><span id="brand">Hostel Manager</span><small>Hostel · Attendance · Locker</small></div>
+    <div class="clock"><div id="ctime"></div><div id="cdate"></div></div>
+    <button id="logout" class="btn sm" type="button">Logout</button>
+  </header>
+  <div class="subbar"><span id="who"></span><span id="sess"></span></div>
+  <nav id="nav" class="nav"></nav>
+  <main id="page"></main>
+</div>
+
+<div id="modal" class="modal"></div>
+<div id="toast" class="toast"></div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
